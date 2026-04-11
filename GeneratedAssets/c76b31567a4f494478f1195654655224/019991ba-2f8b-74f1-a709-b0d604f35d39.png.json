@@ -1,0 +1,20 @@
+{
+    "asset": "c76b31567a4f494478f1195654655224",
+    "fileName": "019991ba-2f8b-74f1-a709-b0d604f35d39.png",
+    "prompt": "first view weapon, road sign with word stop on it",
+    "negativePrompt": "",
+    "model": "242b56c1-2224-41c4-8949-2ba760bbfc69",
+    "modelName": "16-bit Pixel",
+    "customSeed": -1,
+    "w3CTraceId": "21963aaf76915bdae92fd8f849ef2ac6",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

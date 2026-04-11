@@ -1,0 +1,13 @@
+{
+    "asset": "7c3f0d39a2c9afb48883ea84ad847fb3",
+    "fileName": "019aace8-e77f-7298-96ba-977e292b5f52.wav",
+    "prompt": "gun hit effect",
+    "negativePrompt": "",
+    "model": "ee31b223-3fe1-4ae6-bf54-d8a80bb4b0e1",
+    "modelName": "Text to Sound",
+    "customSeed": -1,
+    "w3CTraceId": "2cf8da240efddbddaf546baf73dc1bd3",
+    "duration": 1.3600000143051148,
+    "autoTrim": true,
+    "hasReference": false
+}

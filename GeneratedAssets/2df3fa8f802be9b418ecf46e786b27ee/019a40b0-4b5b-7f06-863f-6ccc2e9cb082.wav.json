@@ -1,0 +1,13 @@
+{
+    "asset": "2df3fa8f802be9b418ecf46e786b27ee",
+    "fileName": "019a40b0-4b5b-7f06-863f-6ccc2e9cb082.wav",
+    "prompt": "Shotgun Shoot",
+    "negativePrompt": "",
+    "model": "ee31b223-3fe1-4ae6-bf54-d8a80bb4b0e1",
+    "modelName": "Text to Sound",
+    "customSeed": -1,
+    "w3CTraceId": "416b95680ea002ed07d23a0fd4f4c2cb",
+    "duration": 3.049999952316284,
+    "autoTrim": true,
+    "hasReference": false
+}

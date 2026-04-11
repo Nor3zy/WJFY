@@ -1,0 +1,13 @@
+{
+    "asset": "8fcbfaf62d8b00e44bed8a4d14fc0ed1",
+    "fileName": "019aaceb-a568-7ace-9474-a630e3ff228b.wav",
+    "prompt": "pistol shot sound",
+    "negativePrompt": "",
+    "model": "ee31b223-3fe1-4ae6-bf54-d8a80bb4b0e1",
+    "modelName": "Text to Sound",
+    "customSeed": -1,
+    "w3CTraceId": "fbd765adfe58d4f137fee1c65d150acc",
+    "duration": 1.0,
+    "autoTrim": true,
+    "hasReference": false
+}
